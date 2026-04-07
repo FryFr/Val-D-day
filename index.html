@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenidos al Val-Verso</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL,GRAD,opsz@400,1,0,24" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="sparkles-container"></div>
+
+    <!-- PANTALLA INICIAL: EL SOBRE (ENTRANCE) -->
+    <div id="entrance-view" class="active">
+        <div class="entrance-bg"></div>
+        <div class="envelope-wrapper perspective">
+            <h1 class="entrance-title">Val-Verso</h1>
+            <p class="entrance-subtitle">Toca el sobre para desatar el multiverso</p>
+            
+            <div id="envelope" class="envelope preserve-3d">
+                <!-- Flap top -->
+                <div class="flap-top"></div>
+                
+                <!-- Letter -->
+                <div class="letter">
+                    <div class="letter-content">
+                        <span class="material-symbols-outlined text-red heart-icon">favorite</span>
+                        <h2>Invitación Especial</h2>
+                        <div class="lines">
+                            <div class="line"></div>
+                            <div class="line"></div>
+                            <div class="line"></div>
+                            <div class="line short"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Front Flaps -->
+                <div class="flap-left"></div>
+                <div class="flap-right"></div>
+                <div class="flap-bottom"></div>
+                
+                <!-- Wax seal -->
+                <div class="wax-seal">
+                    <span>V</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PANTALLA PRINCIPAL: EL EVENTO (MAIN CONTENT) -->
+    <div id="main-view">
+        <header class="main-header">
+            <div class="logo">
+                <span class="material-symbols-outlined">auto_awesome</span>
+                <span>Val-Verso</span>
+            </div>
+            <nav class="desktop-nav">
+                <a href="#hero">Inicio</a>
+                <a href="#tarde-vales">Tarde de Vales</a>
+                <a href="#logistica">Logística</a>
+            </nav>
+        </header>
+
+        <section id="hero" class="hero-section">
+            <h1 class="hero-title pop-out-text">
+                <span class="word">BIENVENIDOS</span>
+                <span class="word">AL</span>
+                <span class="word main-word">VAL-VERSO</span>
+            </h1>
+            
+            <!-- Polaroid Gallery -->
+            <div class="polaroid-gallery">
+                <div class="polaroid p-left">
+                    <div class="polaroid-image">
+                        <img src="Images/1.jpeg" alt="Val-Verso recuerdo 1">
+                    </div>
+                    <p class="polaroid-caption">Universo 1</p>
+                </div>
+                <div class="polaroid p-center">
+                    <div class="polaroid-image">
+                        <img src="Images/17.jpeg" alt="Val-Verso recuerdo Utama">
+                    </div>
+                    <p class="polaroid-caption">Universo Utama</p>
+                </div>
+                <div class="polaroid p-right">
+                    <div class="polaroid-image">
+                        <img src="Images/3.jpeg" alt="Val-Verso recuerdo 3">
+                    </div>
+                    <p class="polaroid-caption">Universo 42</p>
+                </div>
+            </div>
+
+            <!-- Floating Balloons -->
+            <div class="balloon b1"></div>
+            <div class="balloon b2"></div>
+            <div class="balloon b3"></div>
+        </section>
+
+        <section class="countdowns-section">
+            <!-- Dos contadores -->
+            <div class="countdown-card small-card">
+                <h3>El Cumpleaños</h3>
+                <p class="date-text">16 de Abril</p>
+                <div class="digits-row" id="birthday-countdown">
+                    <div class="digit-box"><span class="num" id="b-days">00</span><span class="label">Días</span></div>
+                    <span class="colon">:</span>
+                    <div class="digit-box"><span class="num" id="b-hours">00</span><span class="label">Horas</span></div>
+                    <span class="colon">:</span>
+                    <div class="digit-box"><span class="num" id="b-mins">00</span><span class="label">Min</span></div>
+                    <span class="colon">:</span>
+                    <div class="digit-box"><span class="num" id="b-secs">00</span><span class="label">Seg</span></div>
+                </div>
+            </div>
+
+            <div class="countdown-card massive-card">
+                <div class="glow-effect"></div>
+                <h3 class="gradient-text">LA CELEBRACIÓN</h3>
+                <p class="date-text lg">18 de Abril de 2026</p>
+                
+                <div class="digits-row big" id="party-countdown">
+                     <!-- Javascript will fill this -->
+                     <div class="digit-box"><span class="num" id="p-days">00</span><span class="label">Días</span></div>
+                     <span class="colon">:</span>
+                     <div class="digit-box"><span class="num" id="p-hours">00</span><span class="label">Horas</span></div>
+                     <span class="colon">:</span>
+                     <div class="digit-box"><span class="num" id="p-mins">00</span><span class="label">Min</span></div>
+                     <span class="colon">:</span>
+                     <div class="digit-box"><span class="num" id="p-secs">00</span><span class="label">Seg</span></div>
+                </div>
+                <div class="badge mt-2">¡El portal se abrirá pronto!</div>
+            </div>
+        </section>
+
+        <!-- Tarde de Vales -->
+        <section id="tarde-vales" class="tarde-section">
+            <div class="tarde-container">
+                <div class="tarde-content">
+                    <h2 class="title-3d">TARDE DE VALES <br><span class="subtitle">(Valentinas)</span></h2>
+                    
+                    <div class="mandatory-box">
+                        <div class="icon-pulse">
+                            <span class="material-symbols-outlined">warning</span>
+                        </div>
+                        <div>
+                            <h3 class="mandatory-title">REGLA OBLIGATORIA DEL MULTIVERSO</h3>
+                            <p class="mandatory-text">Todos (sin excepción) deben venir disfrazados de alguna versión/variante de Valentina. Sé audaz, sé creativo, sé parte de la locura.</p>
+                        </div>
+                    </div>
+
+                    <div class="prizes-row">
+                        <div class="prize">
+                            <span class="material-symbols-outlined emoji-gold">emoji_events</span>
+                            <p>El Mejor Disfraz</p>
+                        </div>
+                        <div class="prize">
+                            <span class="material-symbols-outlined emoji-silver">card_giftcard</span>
+                            <p>Premios Sorpresa</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tarde-photos">
+                    <div class="collage">
+                        <img src="Images/4.jpeg" class="collage-img img1">
+                        <img src="Images/5.jpeg" class="collage-img img2">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Logistica -->
+        <section id="logistica" class="logistics-section">
+            <h2>¿Dónde y Cuándo?</h2>
+            
+            <div class="logistics-cards">
+                <div class="log-card">
+                    <span class="material-symbols-outlined icon-blue">calendar_month</span>
+                    <h3>La Fecha</h3>
+                    <p>Sábado 18 de Abril de 2026</p>
+                    <p class="time">A partir de las 2:00 PM (14:00h)</p>
+                </div>
+                <div class="log-card">
+                    <span class="material-symbols-outlined icon-blue">pin_drop</span>
+                    <h3>La Ubicación</h3>
+                    <p>Conjunto Residencial Lancastria B</p>
+                    <p class="city">Bogotá</p>
+                    <button id="show-map-btn" class="pill-btn">Ver Mapa</button>
+                </div>
+            </div>
+
+            <!-- Mapa Embebido -->
+            <div id="map-wrapper" class="map-wrapper hidden">
+                <iframe src="https://maps.google.com/maps?q=Conjunto%20Residencial%20Lancastria%20B&t=&z=17&ie=UTF8&iwloc=&output=embed" width="100%" height="450" style="border:0; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" allowfullscreen="" loading="lazy"></iframe>
+                <div class="map-overlay-text">Base del Val-Verso</div>
+            </div>
+        </section>
+
+        <!-- Footer / Closer -->
+        <footer class="footer-section">
+            <h2 class="closer-title">Bienvenidos al Val-Verso</h2>
+            <div class="emotional-message special-message">
+                <p>Si recibiste esto, siéntete muy especial:</p>
+                <strong>Eres una pieza clave en este multiverso.</strong>
+            </div>
+
+            <div class="reminder">
+                <span class="material-symbols-outlined text-gold">stars</span>
+                <p>No olvides tu regalo</p>
+                <span class="material-symbols-outlined text-gold">stars</span>
+            </div>
+
+            <a href="https://wa.me/573222716723" target="_blank" rel="noopener noreferrer" class="cta-button primary-btn">
+                <span class="material-symbols-outlined">forum</span>
+                CONFIRMAR ASISTENCIA
+            </a>
+
+            <p class="copyright">© 2026 Val-Verso Celestial Editorial</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
