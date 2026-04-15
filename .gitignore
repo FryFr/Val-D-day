@@ -1,0 +1,25 @@
+# Imágenes locales — no se versionan
+Images/
+**/Images/
+
+# Firebase
+.firebase/
+.firebaserc
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencias (por si en algún momento se agregan)
+node_modules/
