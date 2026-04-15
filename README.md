@@ -1,6 +1,8 @@
-# 🌌 Val-Verso — Invitación de Cumpleaños Interactiva
+# 🌌 Val-Verso — Interactive Birthday Invitation
 
 <div align="center">
+
+**🌐 Language:** **English** · [Español](./README.es.md)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -11,131 +13,132 @@
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-1.0.0-blue?style=for-the-badge)
 
-**Invitación web interactiva con temática de multiverso para la celebración de cumpleaños "Val-Verso". Sobre animado en 3D, galerías de fotos polaroid, contadores regresivos en tiempo real y mapa embebido — todo sin frameworks.**
+**An interactive web invitation with a multiverse theme for the "Val-Verso" birthday celebration. 3D animated envelope, polaroid photo galleries, real-time countdowns and embedded map — all without frameworks.**
 
-[Demo](#-demo) · [Características](#-características) · [Instalación](#-instalación) · [Personalización](#-personalización) · [Despliegue](#-despliegue)
+[Demo](#-demo) · [Features](#-features) · [Installation](#-installation) · [Customization](#-customization) · [Deployment](#-deployment)
 
 </div>
 
 ---
 
-## 📋 Tabla de Contenidos
+## 📋 Table of Contents
 
-- [¿Qué es este proyecto?](#-qué-es-este-proyecto)
+- [What is this project?](#-what-is-this-project)
 - [Demo](#-demo)
-- [Características](#-características)
-- [Stack Tecnológico](#-stack-tecnológico)
-- [Estructura del Proyecto](#-estructura-del-proyecto)
-- [Instalación](#-instalación)
-- [Personalización](#-personalización)
-- [Despliegue](#-despliegue)
-- [Roadmap](#-roadmap)
-- [Contribuciones](#-contribuciones)
-- [Créditos](#-créditos)
-- [Licencia](#-licencia)
+- [Features](#-features)
+- [Tech Stack](#-tech-stack)
+- [Project Structure](#-project-structure)
+- [Installation](#-installation)
+- [Customization](#-customization)
+- [Deployment](#-deployment)
+- [Contributing](#-contributing)
+- [License](#-license)
 
 ---
 
-## 🎉 ¿Qué es este proyecto?
+## 🎉 What is this project?
 
-**Val-Verso** es una invitación de cumpleaños completamente interactiva construida con HTML, CSS y JavaScript vanilla. Inspirada en el concepto de multiverso, los invitados reciben un enlace que les presenta un sobre animado en 3D con sello de lacre. Al tocarlo, se abre con una animación fluida y revela el contenido del evento: galería de fotos tipo polaroid, dos contadores regresivos simultáneos, detalles de logística con mapa embebido de Google Maps, y un botón de confirmación de asistencia por WhatsApp.
+**Val-Verso** is a fully interactive birthday invitation built with vanilla HTML, CSS and JavaScript. Inspired by the multiverse concept, guests receive a link that presents them with a 3D animated envelope sealed with wax. On tap, it opens with a smooth animation and reveals the event content: a polaroid-style photo gallery, two simultaneous countdowns, logistics with an embedded Google Maps view, and a one-click WhatsApp RSVP button.
 
-Todo sin frameworks, sin backend, sin dependencias instalables — **funciona con solo abrir el `index.html`.**
+No frameworks. No backend. No installable dependencies — **just open `index.html` and it works.**
 
 ---
 
 ## 🎬 Demo
 
-> 📸 *Agrega aquí un GIF o screenshot del sobre abriéndose y la pantalla principal.*
+<div align="center">
 
-```
-[ GIF de la animación del sobre → contenido principal ]
-```
+![Val-Verso demo](./demo.gif)
 
----
+*Recorded automatically with Playwright.*
 
-## ✨ Características
-
-- 💌 **Sobre animado en 3D** con perspectiva CSS, flap que se abre y sello de lacre con la letra V
-- ✨ **Partículas de destellos** flotantes generadas dinámicamente en el fondo
-- 📸 **Galería polaroid** con fotos inclinadas y efecto hover
-- ⏱️ **Doble contador regresivo en tiempo real** — uno para el cumpleaños y otro para la celebración
-- 🎭 **Sección "Tarde de Vales"** con reglas del concurso de disfraces y premios
-- 📍 **Mapa embebido de Google Maps** con toggle show/hide animado
-- 🖼️ **Galería flotante de recuerdos** dispersa verticalmente por toda la página con animaciones CSS
-- 📱 **Totalmente responsive** — funciona en móvil, tablet y escritorio
-- 💬 **Confirmación de asistencia directa por WhatsApp** con un clic
-- 🎈 **Globos animados** flotando en el fondo del hero
-- 🔥 **Configurado para Firebase Hosting** — deploy con un solo comando
+</div>
 
 ---
 
-## 🛠 Stack Tecnológico
+## ✨ Features
 
-| Capa | Tecnología | Notas |
+- 💌 **3D animated envelope** with CSS perspective, opening flap and a wax seal stamped with the letter V
+- ✨ **Floating sparkle particles** dynamically generated in the background
+- 📸 **Polaroid gallery** with tilted photos and a hover effect
+- ⏱️ **Dual real-time countdown** — one for the birthday and another for the celebration
+- 🎭 **"Tarde de Vales" section** with the costume contest rules and prizes
+- 📍 **Embedded Google Maps** with an animated show/hide toggle
+- 🖼️ **Floating memories gallery** scattered vertically across the page with CSS animations
+- 📱 **Fully responsive** — works on mobile, tablet and desktop
+- 💬 **Direct WhatsApp RSVP** with a single click
+- 🎈 **Animated balloons** floating in the hero background
+- 🔥 **Pre-configured for Firebase Hosting** — deploy with one command
+
+---
+
+## 🛠 Tech Stack
+
+| Layer | Technology | Notes |
 |---|---|---|
-| Estructura | HTML5 | Sin frameworks |
-| Estilos | CSS3 | Variables, animaciones, `perspective`, `preserve-3d` |
-| Lógica | JavaScript Vanilla | Sin jQuery ni librerías |
-| Tipografías | Google Fonts | Plus Jakarta Sans + Outfit |
-| Iconos | Material Symbols Outlined | Google Icons CDN |
-| Mapa | Google Maps Embed API | iFrame embebido, sin API key |
-| Hosting | Firebase Hosting | `firebase.json` incluido |
-| Imágenes | JPEG local | Carpeta `Images/` (no versionada) |
+| Markup | HTML5 | No frameworks |
+| Styling | CSS3 | Variables, animations, `perspective`, `preserve-3d` |
+| Logic | Vanilla JavaScript | No jQuery, no libraries |
+| Fonts | Google Fonts | Plus Jakarta Sans + Outfit |
+| Icons | Material Symbols Outlined | Google Icons CDN |
+| Map | Google Maps Embed API | Embedded iframe, no API key |
+| Hosting | Firebase Hosting | `firebase.json` included |
+| Images | Local JPEG | `Images/` folder (not versioned) |
 
-> ⚡ **Cero dependencias instalables.** No hay `package.json`, no hay `node_modules`. Abre y funciona.
+> ⚡ **Zero installable dependencies.** No `package.json`, no `node_modules`. Open it and it runs.
 
 ---
 
-## 📁 Estructura del Proyecto
+## 📁 Project Structure
 
 ```
 Val-D-day/
 │
-├── index.html              # Página principal — toda la estructura del evento
-├── style.css               # Estilos globales, animaciones y responsive
-├── script.js               # Lógica: sobre, contadores, galería flotante, mapa
-├── firebase.json           # Configuración de Firebase Hosting
-├── .gitignore              # Excluye Images/ y archivos de Firebase locales
+├── index.html              # Main page — full event structure
+├── style.css               # Global styles, animations and responsive layout
+├── script.js               # Logic: envelope, countdowns, floating gallery, map
+├── firebase.json           # Firebase Hosting configuration
+├── demo.gif                # Auto-generated demo (Playwright)
+├── .gitignore              # Excludes Images/ and local Firebase files
 │
-└── Images/                 # ⚠️ NO versionada (ver .gitignore)
-    ├── 1.jpeg  → 5.jpeg    # Usadas en polaroids y collage de secciones
-    └── 6.jpeg  → 24.jpeg   # Galería flotante dispersa en la página
+└── Images/                 # ⚠️ NOT versioned (see .gitignore)
+    ├── 1.jpeg  → 5.jpeg    # Used in polaroids and section collages
+    └── 6.jpeg  → 24.jpeg   # Floating gallery scattered across the page
 ```
 
-> ⚠️ **Importante:** la carpeta `Images/` está excluida del repositorio vía `.gitignore`. Si clonás el proyecto, vas a necesitar agregar tus propias fotos numeradas del `1.jpeg` al `24.jpeg` para que la galería funcione completa.
+> ⚠️ **Important:** the `Images/` folder is excluded from the repo via `.gitignore`. If you clone the project, you'll need to drop your own numbered photos `1.jpeg` to `24.jpeg` for the gallery to render fully.
 
-### ¿Qué hace cada archivo?
+### What does each file do?
 
-**`index.html`** — Contiene dos vistas: `#entrance-view` (el sobre) y `#main-view` (el evento). JavaScript hace el crossfade entre ellas al abrir el sobre.
+**`index.html`** — Holds two views: `#entrance-view` (the envelope) and `#main-view` (the event). JavaScript crossfades between them when the envelope opens.
 
-**`style.css`** — Maneja la transformación 3D del sobre (`rotateX`), los keyframes de los globos, destellos, polaroids, contadores y el layout responsive.
+**`style.css`** — Handles the envelope's 3D transform (`rotateX`), keyframes for balloons, sparkles, polaroids, countdowns and the responsive layout.
 
-**`script.js`** — Cinco módulos:
-1. Generación de partículas sparkle
-2. Lógica de apertura del sobre + crossfade
-3. Dos contadores regresivos con `setInterval`
-4. Toggle del mapa
-5. Galería flotante de recuerdos con posicionamiento aleatorio
+**`script.js`** — Five modules:
+1. Sparkle particle generation
+2. Envelope opening logic + crossfade
+3. Two countdowns running on `setInterval`
+4. Map toggle
+5. Floating memories gallery with random positioning
 
-**`firebase.json`** — Configuración mínima de Firebase Hosting que sirve los archivos estáticos del directorio raíz.
+**`firebase.json`** — Minimal Firebase Hosting config that serves the static files from the project root.
 
 ---
 
-## 🚀 Instalación
+## 🚀 Installation
 
-### Opción A — Abrir localmente *(más simple)*
+### Option A — Open locally *(simplest)*
 
 ```bash
-# 1. Cloná el repositorio
-git clone https://github.com/Nicolas211202/Val-D-day.git
+# 1. Clone the repo
+git clone https://github.com/FryFr/Val-D-day.git
 
-# 2. Entrá a la carpeta
+# 2. Enter the folder
 cd Val-D-day
 
-# 3. Agregá tus imágenes en Images/ (1.jpeg a 24.jpeg)
+# 3. Drop your photos in Images/ (1.jpeg through 24.jpeg)
 
-# 4. Abrí en tu navegador
+# 4. Open it in your browser
 # Windows
 start index.html
 # macOS
@@ -144,88 +147,88 @@ open index.html
 xdg-open index.html
 ```
 
-> ✅ No necesitás instalar nada más. El proyecto es 100% estático.
+> ✅ Nothing else to install. The project is 100% static.
 
-### Opción B — Servidor local *(recomendado para desarrollo)*
+### Option B — Local server *(recommended for development)*
 
-Si querés evitar restricciones de CORS al cargar imágenes locales:
+To avoid CORS issues when loading local images:
 
 ```bash
-# Con Python (viene instalado en macOS/Linux)
+# With Python (preinstalled on macOS/Linux)
 python3 -m http.server 8080
 
-# Con Node.js
+# With Node.js
 npx serve .
 
-# Luego abrí en el navegador:
+# Then open:
 # http://localhost:8080
 ```
 
 ---
 
-## 🎨 Personalización
+## 🎨 Customization
 
-### Cambiar las fechas de los contadores
+### Change the countdown dates
 
-En `script.js`, ajustá estas líneas:
+In `script.js`, update these lines:
 
 ```javascript
-// Fecha de la celebración principal
+// Main celebration date
 const partyDate = new Date("2026-04-18T14:00:00").getTime();
 
-// Fecha del cumpleaños
+// Birthday date
 const birthdayDate = new Date("2026-04-16T00:00:00").getTime();
 ```
 
-### Cambiar el número de WhatsApp
+### Change the WhatsApp number
 
-En `index.html`, reemplazá el número en el botón de confirmación:
+In `index.html`, replace the number inside the RSVP button:
 
 ```html
-<!-- Formato: código de país + número, sin + ni espacios -->
+<!-- Format: country code + number, no + or spaces -->
 <a href="https://wa.me/573222716723" ...>
 ```
 
-### Cambiar las fotos
+### Change the photos
 
-Reemplazá los archivos en `Images/` manteniendo los mismos nombres (`1.jpeg` a `24.jpeg`). Las imágenes `1–5` se usan en las secciones fijas y `6–24` se dispersan automáticamente como galería flotante.
+Replace the files inside `Images/` keeping the same filenames (`1.jpeg` to `24.jpeg`). Images `1–5` are used in fixed sections, and `6–24` are scattered automatically as the floating gallery.
 
-### Cambiar la ubicación del mapa
+### Change the map location
 
-En `index.html`, reemplazá la query del `<iframe>`:
+In `index.html`, replace the `<iframe>` query:
 
 ```html
-<!-- Cambia "Conjunto%20Residencial%20Lancastria%20B" por tu dirección -->
-<iframe src="https://maps.google.com/maps?q=TU+DIRECCION+AQUI&...">
+<!-- Replace "Conjunto%20Residencial%20Lancastria%20B" with your address -->
+<iframe src="https://maps.google.com/maps?q=YOUR+ADDRESS+HERE&...">
 ```
 
-### Cambiar los textos del evento
+### Change the event copy
 
-Los textos están en `index.html` en secciones claramente identificadas con IDs:
+Texts live in `index.html` under clearly labeled section IDs:
 
-| ID | Contenido |
+| ID | Content |
 |---|---|
-| `#hero` | Título y nombre del evento |
-| `#tarde-vales` | Reglas y dinámica del concurso |
-| `#logistica` | Fecha, hora y lugar |
-| `footer` | Mensaje de cierre y confirmación |
+| `#hero` | Title and event name |
+| `#tarde-vales` | Contest rules and dynamics |
+| `#logistica` | Date, time and venue |
+| `footer` | Closing message and RSVP |
 
 ---
 
-## 🌐 Despliegue
+## 🌐 Deployment
 
-### Firebase Hosting *(configurado por defecto)*
+### Firebase Hosting *(default setup)*
 
-El proyecto ya incluye `firebase.json`, así que el deploy es directo:
+The project ships with `firebase.json`, so deploying is straightforward:
 
 ```bash
-# 1. Instalá Firebase CLI (una sola vez)
+# 1. Install Firebase CLI (one time)
 npm install -g firebase-tools
 
-# 2. Iniciá sesión
+# 2. Sign in
 firebase login
 
-# 3. Inicializá el proyecto (si no lo hiciste)
+# 3. Initialize the project (if you haven't)
 firebase use --add
 
 # 4. Deploy
@@ -234,15 +237,15 @@ firebase deploy --only hosting
 
 ### GitHub Pages
 
-1. Subí el proyecto a un repositorio de GitHub
-2. Andá a **Settings → Pages**
-3. En **Source**, seleccioná la rama `main` y carpeta `/ (root)`
-4. GitHub generará una URL tipo `https://nicolas211202.github.io/Val-D-day/`
+1. Push the project to a GitHub repo
+2. Go to **Settings → Pages**
+3. Under **Source**, select branch `main` and folder `/ (root)`
+4. GitHub will generate a URL like `https://fryfr.github.io/Val-D-day/`
 
-### Netlify *(el más rápido)*
+### Netlify *(fastest)*
 
-1. Arrastrá la carpeta del proyecto a [app.netlify.com/drop](https://app.netlify.com/drop)
-2. Obtenés una URL pública en segundos, sin configuración
+1. Drag the project folder onto [app.netlify.com/drop](https://app.netlify.com/drop)
+2. You get a public URL in seconds, zero config
 
 ### Vercel
 
@@ -252,61 +255,38 @@ npx vercel --prod
 
 ---
 
-## 🗺 Roadmap
+## 🤝 Contributing
 
-- [ ] Modo oscuro / claro con toggle
-- [ ] Página de RSVP con formulario conectado a Google Sheets
-- [ ] Galería post-evento con lightbox
-- [ ] Música de fondo con toggle de audio
-- [ ] Versión reutilizable como template para otros eventos
-- [ ] Animación de confetti al llegar la hora exacta del evento
+Want to improve the project?
 
----
-
-## 🤝 Contribuciones
-
-Si querés mejorar el proyecto:
-
-1. **Fork** este repositorio
-2. Creá tu rama:
+1. **Fork** this repo
+2. Create your branch:
    ```bash
-   git checkout -b feature/mi-mejora
+   git checkout -b feature/my-improvement
    ```
-3. Commiteá con mensajes claros:
+3. Commit with clear messages:
    ```bash
-   git commit -m "feat: agregar confetti al llegar la hora del evento"
+   git commit -m "feat: add confetti when the event time hits"
    ```
-4. Abrí un **Pull Request**
+4. Open a **Pull Request**
 
-### Convención de commits
+### Commit convention
 
-| Prefijo | Uso |
+| Prefix | Use |
 |---|---|
-| `feat:` | Nueva funcionalidad |
-| `fix:` | Corrección de bug |
-| `style:` | Cambios visuales / CSS |
-| `docs:` | Solo documentación |
+| `feat:` | New functionality |
+| `fix:` | Bug fix |
+| `style:` | Visual / CSS changes |
+| `docs:` | Documentation only |
 
 ---
 
-## 👨‍💻 Créditos
+## 📄 License
 
-**Nicolás Sánchez Vargas**
-- GitHub: [@Nicolas211202](https://github.com/Nicolas211202)
-- LinkedIn: [linkedin.com/in/nicolas-sanchez-56261522a](https://www.linkedin.com/in/nicolas-sanchez-56261522a/)
-
----
-
-## 📄 Licencia
-
-Distribuido bajo la licencia **MIT**. Consulta el archivo [`LICENSE`](./LICENSE) para más detalles.
-
-```
-MIT License — Copyright (c) 2026 Nicolás Sánchez Vargas
-```
+Distributed under the **MIT** license. See [`LICENSE`](./LICENSE) for details.
 
 ---
 
 <div align="center">
-  <sub>Hecho con ❤️, CSS puro y muchas animaciones · ¿Te gustó? Dale una ⭐ al repo</sub>
+  <sub>Built with ❤️, pure CSS and a lot of animations · Liked it? Drop a ⭐ on the repo</sub>
 </div>
